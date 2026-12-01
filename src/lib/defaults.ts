@@ -5,6 +5,9 @@ import type {
   Product,
 } from "@/types/database";
 
+export const INSTAGRAM_URL =
+  "https://www.instagram.com/tf_natures_foods?fqnt=a2ZrZno1Y2czcnNq";
+
 export interface VideoReelItem {
   id: string;
   title: string;

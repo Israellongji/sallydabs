@@ -4,7 +4,8 @@ import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { Menu, X, ShoppingBag, ShieldCheck } from "lucide-react";
+import { Menu, X, ShoppingBag, ShieldCheck, Instagram } from "lucide-react";
+import { INSTAGRAM_URL } from "@/lib/defaults";
 
 const NAV_LINKS = [
   { href: "/", label: "Home" },
@@ -62,6 +63,16 @@ export function Navbar() {
         </nav>
 
         <div className="hidden items-center gap-3 md:flex">
+          <a
+            href={INSTAGRAM_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Follow SallyDabs on Instagram"
+            title="Follow @tf_natures_foods on Instagram"
+            className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#dfd2be] text-[#5a4a3d] transition hover:border-[#C87D20] hover:text-[#C87D20]"
+          >
+            <Instagram className="h-4 w-4" />
+          </a>
           <Link
             href="/admin"
             className="inline-flex items-center gap-1.5 rounded-full border border-[#dfd2be] px-3.5 py-2 text-xs font-semibold text-[#5a4a3d] transition hover:border-[#155724] hover:text-[#155724]"
@@ -113,6 +124,15 @@ export function Navbar() {
               >
                 Place Order
               </Link>
+              <a
+                href={INSTAGRAM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#dfd2be] text-[#5a4a3d]"
+              >
+                <Instagram className="h-4 w-4" />
+              </a>
               <Link
                 href="/admin"
                 onClick={() => setOpen(false)}

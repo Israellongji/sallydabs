@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Leaf, MessageCircle, Mail, MapPin } from "lucide-react";
+import { Instagram, Leaf, MessageCircle, Mail, MapPin } from "lucide-react";
+import { INSTAGRAM_URL } from "@/lib/defaults";
 
 export function Footer() {
   const whatsappNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "2348000000000";
@@ -98,6 +99,17 @@ export function Footer() {
                 >
                   <MessageCircle className="h-4 w-4" />
                   Chat on WhatsApp
+                </a>
+              </li>
+              <li>
+                <a
+                  href={INSTAGRAM_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 text-[#f6c478] hover:text-white transition"
+                >
+                  <Instagram className="h-4 w-4" />
+                  Instagram (@tf_natures_foods)
                 </a>
               </li>
               <li>

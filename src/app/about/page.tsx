@@ -5,10 +5,12 @@ import {
   ArrowRight,
   Award,
   GraduationCap,
+  Instagram,
   ShieldCheck,
   Snowflake,
   Sparkles,
 } from "lucide-react";
+import { INSTAGRAM_URL } from "@/lib/defaults";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { CeoPortraitSwitcher } from "@/components/CeoPortraitSwitcher";
@@ -171,6 +173,15 @@ export default async function AboutPage() {
                   <Award className="h-4 w-4 text-[#C87D20]" />
                   Explore Gallery
                 </Link>
+                <a
+                  href={INSTAGRAM_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full border border-[#dfd2be] px-6 py-3 text-sm font-semibold text-[#9A5E14] hover:bg-[#fdf7ec]"
+                >
+                  <Instagram className="h-4 w-4" />
+                  @tf_natures_foods
+                </a>
               </div>
             </div>
           </div>
