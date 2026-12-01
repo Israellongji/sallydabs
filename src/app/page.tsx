@@ -3,12 +3,13 @@ import Image from "next/image";
 import {
   ArrowRight,
   Check,
-  Droplets,
   Heart,
   Leaf,
-  Sparkles,
-  Award,
   ShoppingBag,
+  Snowflake,
+  Baby,
+  ShieldCheck,
+  Users,
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
@@ -42,9 +43,9 @@ export default async function HomePage() {
         <section className="relative overflow-hidden border-b border-[#eadfce] bg-gradient-to-b from-[#FDFBF7] via-[#FBF5EA] to-[#F6EFE4]">
           <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 py-14 sm:px-6 md:py-20 lg:grid-cols-12 lg:px-8">
             <div className="lg:col-span-6">
-              <div className="inline-flex items-center gap-2 rounded-full border border-[#d6c5ab] bg-white/80 px-4 py-1.5 text-xs font-semibold text-[#155724] shadow-sm">
+              <div className="inline-flex items-center gap-2 rounded-full border border-[#d6c5ab] bg-white/85 px-4 py-1.5 text-xs font-semibold text-[#155724] shadow-sm">
                 <Leaf className="h-3.5 w-3.5 text-[#C87D20]" />
-                100% Pure Phoenix dactylifera (Dabino) • Zero Refined Sugar
+                Health Food Store • 200+ Happy Customers • Infant &amp; Diabetic Friendly
               </div>
 
               <h1 className="font-serif-display mt-6 text-4xl font-bold leading-[1.12] tracking-tight text-[#1F1610] sm:text-5xl lg:text-6xl">
@@ -53,11 +54,11 @@ export default async function HomePage() {
               </h1>
 
               <p className="mt-5 max-w-xl text-base leading-relaxed text-[#5a4b3f] sm:text-lg">
-                Welcome to <strong>SallyDabs</strong> — home of{" "}
-                <em>Nature&apos;s Pure Date Syrup</em> and{" "}
-                <em>Certified Organic Dates Powder</em>. Founded by{" "}
-                <strong>Salome Best (Sally)</strong> to bring wholesome, mineral-rich
-                Dabino sweetness into every Nigerian home.
+                Welcome to <strong>SallyDabs</strong> — a trusted Nigerian health food
+                store trusted by <strong>over 200 happy customers</strong> for 100% pure{" "}
+                <em>Date Syrup</em> and <em>Date Powder (Dabino)</em>. Infant and
+                diabetic friendly, naturally low-glycemic, and crafted by Biochemist
+                &amp; Biotechnologist <strong>Salome Best (Sally)</strong>.
               </p>
 
               <div className="mt-8 flex flex-wrap items-center gap-4">
@@ -80,21 +81,21 @@ export default async function HomePage() {
               <div className="mt-10 grid grid-cols-3 gap-4 border-t border-[#e5d8c5] pt-6">
                 <div>
                   <p className="font-serif-display text-2xl font-bold text-[#155724]">
-                    100%
+                    200+
                   </p>
-                  <p className="text-xs text-[#645549]">Dates &amp; Water Only</p>
+                  <p className="text-xs text-[#645549]">Happy Healthy Customers</p>
                 </div>
                 <div>
                   <p className="font-serif-display text-2xl font-bold text-[#C87D20]">
-                    0g
+                    46–55
                   </p>
-                  <p className="text-xs text-[#645549]">Added Cane Sugar</p>
+                  <p className="text-xs text-[#645549]">Low Glycemic Index</p>
                 </div>
                 <div>
                   <p className="font-serif-display text-2xl font-bold text-[#155724]">
-                    24%
+                    100%
                   </p>
-                  <p className="text-xs text-[#645549]">Daily Potassium / Serving</p>
+                  <p className="text-xs text-[#645549]">Natural &amp; Preservative-Free</p>
                 </div>
               </div>
             </div>
@@ -214,78 +215,165 @@ export default async function HomePage() {
           </div>
         </section>
 
-        {/* WHY SALLYDABS + SYRUP & POWDER FEATURE */}
+        {/* WHY SALLYDABS + GLYCEMIC COMPARISON & WELLNESS */}
         <section className="border-y border-[#eadfce] bg-[#F6EFE4]/70 py-16 lg:py-20">
-          <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
-            <div className="grid grid-cols-2 gap-4 lg:col-span-6">
-              <div className="relative aspect-[4/5] overflow-hidden rounded-3xl border border-[#e3d4be] shadow-md">
-                <Image
-                  src="/images/date-powder-bowl.jpg"
-                  alt="Fine Organic Date Powder in ceramic bowl"
-                  fill
-                  className="object-cover"
-                  sizes="(max-width: 1024px) 50vw, 300px"
-                />
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-16">
+            <div className="grid items-center gap-12 lg:grid-cols-12">
+              <div className="grid grid-cols-2 gap-4 lg:col-span-6">
+                <div className="relative aspect-[4/5] overflow-hidden rounded-3xl border border-[#e3d4be] shadow-md">
+                  <Image
+                    src="/images/date-powder-bowl.jpg"
+                    alt="Fine Organic Date Powder in ceramic bowl"
+                    fill
+                    className="object-cover"
+                    sizes="(max-width: 1024px) 50vw, 300px"
+                  />
+                </div>
+                <div className="relative mt-8 aspect-[4/5] overflow-hidden rounded-3xl border border-[#e3d4be] shadow-md">
+                  <Image
+                    src="/images/syrup-nutrition-label.jpg"
+                    alt="Nature's Date Syrup Back Nutrition Label"
+                    fill
+                    className="object-cover"
+                    sizes="(max-width: 1024px) 50vw, 300px"
+                  />
+                </div>
               </div>
-              <div className="relative mt-8 aspect-[4/5] overflow-hidden rounded-3xl border border-[#e3d4be] shadow-md">
-                <Image
-                  src="/images/syrup-nutrition-label.jpg"
-                  alt="Nature's Date Syrup Back Nutrition Label"
-                  fill
-                  className="object-cover"
-                  sizes="(max-width: 1024px) 50vw, 300px"
-                />
+
+              <div className="lg:col-span-6">
+                <span className="text-xs font-bold uppercase tracking-widest text-[#C87D20]">
+                  The Smart Sweetener Comparison
+                </span>
+                <h2 className="font-serif-display mt-2 text-3xl font-bold text-[#1F1610] sm:text-4xl">
+                  Lowest Glycemic Index &amp; Rich Whole-Food Fiber
+                </h2>
+                <p className="mt-4 text-sm leading-relaxed text-[#5c4e43] sm:text-base">
+                  Unlike refined white sugar or even honey, pure Date Syrup carries a{" "}
+                  <strong>lower Glycemic Index (46–55)</strong> alongside natural{" "}
+                  <strong>potassium, magnesium, zinc, and dietary fiber</strong> — making
+                  it gentle, infant-friendly, and diabetic-friendly with a smooth, rich
+                  natural flavor.
+                </p>
+
+                {/* Glycemic Comparison Cards */}
+                <div className="mt-6 space-y-3">
+                  <div className="flex items-center justify-between rounded-2xl border-2 border-[#155724] bg-white p-4 shadow-sm">
+                    <div>
+                      <p className="text-sm font-bold text-[#155724]">
+                        SallyDabs Date Syrup &amp; Powder
+                      </p>
+                      <p className="text-xs text-[#5c4e43]">
+                        Potassium • Magnesium • Zinc • Rich in Dietary Fiber
+                      </p>
+                    </div>
+                    <span className="rounded-full bg-[#155724] px-3.5 py-1 text-xs font-bold text-white">
+                      GI 46 – 55 (Lowest)
+                    </span>
+                  </div>
+                  <div className="flex items-center justify-between rounded-2xl border border-[#e5d8c5] bg-white/80 p-3.5">
+                    <div>
+                      <p className="text-sm font-semibold text-[#1F1610]">Honey</p>
+                      <p className="text-xs text-[#7c6a5b]">No dietary fiber</p>
+                    </div>
+                    <span className="rounded-full bg-[#f6efe4] px-3 py-1 text-xs font-semibold text-[#9A5E14]">
+                      GI 55 – 58
+                    </span>
+                  </div>
+                  <div className="flex items-center justify-between rounded-2xl border border-[#e5d8c5] bg-white/80 p-3.5">
+                    <div>
+                      <p className="text-sm font-semibold text-[#1F1610]">
+                        Refined White Sugar
+                      </p>
+                      <p className="text-xs text-[#7c6a5b]">
+                        Empty calories • Zero fiber or minerals
+                      </p>
+                    </div>
+                    <span className="rounded-full bg-red-50 px-3 py-1 text-xs font-semibold text-red-700">
+                      GI 65 (Highest)
+                    </span>
+                  </div>
+                </div>
               </div>
             </div>
 
-            <div className="lg:col-span-6">
-              <span className="text-xs font-bold uppercase tracking-widest text-[#C87D20]">
-                Pure Ingredients, Honest Nutrition
-              </span>
-              <h2 className="font-serif-display mt-2 text-3xl font-bold text-[#1F1610] sm:text-4xl">
-                Nothing Added. Nothing Artificial. Just Pure Dabino.
-              </h2>
-              <p className="mt-4 text-sm leading-relaxed text-[#5c4e43] sm:text-base">
-                Every jar of SallyDabs Date Syrup and every pouch of Dates Powder is made
-                from carefully selected <em>Phoenix dactylifera</em> dates. Rich in natural
-                minerals, gentle on digestion, and ideal for children, fitness lovers,
-                bakers, and families reducing refined sugar.
-              </p>
+            {/* Targeted Health & Family Benefits */}
+            <div>
+              <div className="max-w-2xl">
+                <span className="text-xs font-bold uppercase tracking-widest text-[#C87D20]">
+                  Science-Backed Everyday Nourishment
+                </span>
+                <h2 className="font-serif-display mt-2 text-3xl font-bold text-[#1F1610]">
+                  Designed For Every Stage of Family Wellness
+                </h2>
+              </div>
 
-              <div className="mt-6 grid gap-4 sm:grid-cols-2">
-                {[
-                  {
-                    icon: Droplets,
-                    title: "Smooth Caramel Syrup",
-                    desc: "Made from Dates & Water only — pour over pancakes, pap, oats, or yogurt.",
-                  },
-                  {
-                    icon: Sparkles,
-                    title: "Velvety Date Powder",
-                    desc: "Finely milled organic Dabino — dissolves effortlessly in tea, baby food & cakes.",
-                  },
-                  {
-                    icon: Heart,
-                    title: "Nutrient-Dense",
-                    desc: "Naturally rich in potassium (24% DV), dietary fiber, iron, and vitamin B6.",
-                  },
-                  {
-                    icon: Award,
-                    title: "Small-Batch Freshness",
-                    desc: "Every production batch is coded and quality-checked by Salome Best.",
-                  },
-                ].map((item) => (
-                  <div
-                    key={item.title}
-                    className="rounded-2xl border border-[#e5d8c5] bg-white p-4 shadow-sm"
-                  >
-                    <item.icon className="h-5 w-5 text-[#155724]" />
-                    <h3 className="mt-2 text-sm font-bold text-[#1F1610]">{item.title}</h3>
-                    <p className="mt-1 text-xs leading-relaxed text-[#645549]">
-                      {item.desc}
+              <div className="mt-8 grid gap-6 md:grid-cols-3">
+                <div className="rounded-3xl border border-[#e5d8c5] bg-white p-6 shadow-sm">
+                  <div className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-[#155724]/10 text-[#155724]">
+                    <Baby className="h-5 w-5" />
+                  </div>
+                  <h3 className="font-serif-display mt-4 text-xl font-bold text-[#1F1610]">
+                    Infant &amp; Diabetic Friendly
+                  </h3>
+                  <p className="mt-2 text-xs leading-relaxed text-[#5c4e43] sm:text-sm">
+                    With a gentle glycemic index of 46–55 and whole-fruit dietary fiber,
+                    our syrup and powder naturally sweeten baby cereals, pap (ogi),
+                    smoothies, and daily meals without harsh sugar spikes.
+                  </p>
+                </div>
+
+                <div className="rounded-3xl border border-[#e5d8c5] bg-white p-6 shadow-sm">
+                  <div className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-[#C87D20]/15 text-[#9A5E14]">
+                    <Heart className="h-5 w-5" />
+                  </div>
+                  <h3 className="font-serif-display mt-4 text-xl font-bold text-[#1F1610]">
+                    Maternal &amp; Pregnancy Care
+                  </h3>
+                  <ul className="mt-2 space-y-1.5 text-xs leading-relaxed text-[#5c4e43]">
+                    <li>• <strong>Dietary Fiber:</strong> Helps relieve pregnancy-related constipation naturally.</li>
+                    <li>• <strong>Folate &amp; Vitamin K:</strong> Supports fetal brain, spinal cord &amp; bone development.</li>
+                    <li>• <strong>Natural Iron:</strong> Helps nourish blood health and combat pregnancy anemia.</li>
+                    <li>• <strong>Late-Pregnancy Support:</strong> Traditionally valued for supporting natural uterine tone &amp; smoother labor.</li>
+                  </ul>
+                </div>
+
+                <div className="rounded-3xl border border-[#e5d8c5] bg-white p-6 shadow-sm">
+                  <div className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-[#155724]/10 text-[#155724]">
+                    <ShieldCheck className="h-5 w-5" />
+                  </div>
+                  <h3 className="font-serif-display mt-4 text-xl font-bold text-[#1F1610]">
+                    Men&apos;s Reproductive Nourishment
+                  </h3>
+                  <p className="mt-2 text-xs leading-relaxed text-[#5c4e43] sm:text-sm">
+                    The male body produces around 1,500 sperm cells every second, making
+                    quality cellular nutrition vital. Dates are naturally rich in{" "}
+                    <strong>Magnesium and Zinc</strong> — essential mineral cofactors
+                    for healthy spermatogenesis — made effortless and affordable in our
+                    daily syrup and powder.
+                  </p>
+                </div>
+              </div>
+
+              {/* Storage Caution Callout */}
+              <div className="mt-6 flex flex-col gap-3 rounded-2xl border border-[#bcd4c0] bg-[#edf6ee] p-5 sm:flex-row sm:items-center sm:justify-between">
+                <div className="flex items-start gap-3">
+                  <Snowflake className="mt-0.5 h-5 w-5 shrink-0 text-[#155724]" />
+                  <div>
+                    <p className="text-sm font-bold text-[#155724]">
+                      Freshness &amp; Storage Caution: Keep Cold Once Opened
+                    </p>
+                    <p className="mt-0.5 text-xs text-[#2b4c30]">
+                      Because SallyDabs Date Syrup is 100% natural with{" "}
+                      <strong>zero preservatives</strong>, please keep your jar or
+                      squeeze bottle <strong>refrigerated or frozen</strong> once the
+                      seal is opened.
                     </p>
                   </div>
-                ))}
+                </div>
+                <div className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white px-4 py-1.5 text-xs font-bold text-[#155724] shadow-sm">
+                  <Users className="h-3.5 w-3.5 text-[#C87D20]" />
+                  200+ Happy Customers
+                </div>
               </div>
             </div>
           </div>
@@ -318,13 +406,20 @@ export default async function HomePage() {
                   <li className="flex items-center gap-2.5">
                     <Check className="h-4 w-4 text-[#E6A83A]" />
                     <span>
+                      <strong>B.Sc. Biochemistry (UniJos)</strong> &amp;{" "}
+                      <strong>M.Sc. Biotechnology (NDA Kaduna)</strong>
+                    </span>
+                  </li>
+                  <li className="flex items-center gap-2.5">
+                    <Check className="h-4 w-4 text-[#E6A83A]" />
+                    <span>
                       <strong>Sally</strong> (Salome Best) + <strong>Dabs</strong> (Dabino /
                       Dates) = <strong>SallyDabs</strong>
                     </span>
                   </li>
                   <li className="flex items-center gap-2.5">
                     <Check className="h-4 w-4 text-[#E6A83A]" />
-                    <span>Committed to pure, preservative-free Nigerian nutrition</span>
+                    <span>Over 200 happy customers enjoying healthier natural living</span>
                   </li>
                 </ul>
                 <div className="mt-8 flex flex-wrap gap-3">
