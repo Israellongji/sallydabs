@@ -3,6 +3,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import { VideoGallerySection } from "@/components/VideoGallerySection";
+import { DEFAULT_VIDEOS } from "@/lib/defaults";
 import { getPublicGallery } from "@/lib/data";
 
 export const dynamic = "force-dynamic";
@@ -72,6 +74,22 @@ export default async function GalleryPage() {
             </figure>
           ))}
         </div>
+
+        <section id="videos" className="mt-16 border-t border-[#eadfce] pt-14">
+          <div className="mb-8 max-w-2xl">
+            <span className="text-xs font-bold uppercase tracking-widest text-[#C87D20]">
+              Video Reels
+            </span>
+            <h2 className="font-serif-display mt-2 text-3xl font-bold text-[#1F1610]">
+              SallyDabs in Motion
+            </h2>
+            <p className="mt-2 text-sm text-[#5c4e43]">
+              Explore how we prepare, bottle, package, and serve our 100% pure Dabino Date
+              Syrup and Date Powder.
+            </p>
+          </div>
+          <VideoGallerySection videos={DEFAULT_VIDEOS} />
+        </section>
       </main>
       <Footer />
     </div>

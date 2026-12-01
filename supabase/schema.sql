@@ -168,7 +168,7 @@ create table if not exists public.business_settings (
   business_name text not null default 'SallyDabs (Nature''s Foods)',
   ceo_name text not null default 'Salome Best (Sally)',
   ceo_bio text not null default '',
-  ceo_image_url text not null default '/images/ceo-portrait.jpg',
+  ceo_image_url text not null default '/images/sally1.jpg',
   bank_name text not null default '',
   account_name text not null default 'SallyDabs / Salome Best',
   account_number text not null default '',
@@ -227,7 +227,7 @@ values (
   'SallyDabs (Nature''s Foods)',
   'Salome Best (Sally)',
   'Salome Best — popularly known as Sally — founded SallyDabs from her passion for wholesome, unrefined Nigerian nutrition. Combining her nickname Sally with Dabino (the Hausa word for Dates), she crafts 100% pure, additive-free Date Syrup and Date Powder for families across Nigeria and beyond.',
-  '/images/ceo-portrait.jpg'
+  '/images/sally1.jpg'
 ) on conflict (id) do nothing;
 
 insert into public.products (slug, name, category, unit_label, description, price_ngn, cost_ngn, image_url, sort_order)
@@ -238,9 +238,9 @@ values
     'syrup',
     '500g Glass Jar (Bottle)',
     '100% natural Phoenix dactylifera date syrup made solely from sun-ripened dates and pure water. Zero refined sugar, zero preservatives. Rich caramel notes perfect for pancakes, tea, smoothies, and baking.',
-    4500,
-    2100,
-    '/images/syrup-jars-dates.jpg',
+    7000,
+    3200,
+    '/images/IMG_5157.jpg',
     1
   ),
   (
@@ -249,8 +249,8 @@ values
     'syrup',
     '100ml Squeeze Bottle',
     'Convenient pocket-friendly 100ml squeeze bottle of our signature 100% organic Dabino date syrup. Easy-pour cap for breakfast tables, lunchboxes, and travel.',
-    1800,
-    850,
+    1400,
+    700,
     '/images/syrup-family-bottles.jpg',
     2
   ),
@@ -260,8 +260,8 @@ values
     'powder',
     '500g Stand-Up Pouch (Pack)',
     'Finely milled, 100% pure dehydrated dates powder (Dabino). Naturally sweet, fiber-rich whole-food sugar replacement for pap (ogi), oatmeal, baby cereals, pastries, and spiced lattes.',
-    4000,
-    1800,
+    5000,
+    2300,
     '/images/date-powder-pouch.jpg',
     3
   ),
@@ -271,8 +271,8 @@ values
     'bundle',
     'Combo Pack (1 Jar + 1 Pack)',
     'The complete natural sweetener pantry set: one 500g glass jar of Nature''s Date Syrup paired with one 500g stand-up pouch of Organic Dates Powder.',
-    8000,
-    3900,
+    10000,
+    5200,
     '/images/outdoor-showcase.jpg',
     4
   )
@@ -280,14 +280,17 @@ on conflict (slug) do nothing;
 
 insert into public.gallery_items (title, caption, category, image_url, sort_order)
 values
-  ('Nature''s Date Syrup Glass Jars', 'Freshly sealed jars alongside whole Dabino dates.', 'products', '/images/syrup-jars-dates.jpg', 1),
-  ('Certified Organic Dates Powder', 'Our signature green stand-up pouch — no additives, no preservatives.', 'products', '/images/date-powder-pouch.jpg', 2),
-  ('Full Syrup Family Lineup', 'Available in classic 500g glass jars and handy 100ml squeeze bottles.', 'products', '/images/syrup-family-bottles.jpg', 3),
-  ('Golden Drizzle Over Pancakes', 'Rich natural caramel flavour without a single grain of refined sugar.', 'lifestyle', '/images/hero-drizzle.jpg', 4),
-  ('Velvety Dabino Date Powder', 'Fine-milled date sugar ready for morning tea, lattes, and baking.', 'lifestyle', '/images/date-powder-bowl.jpg', 5),
-  ('Sun-Ripened Dates Harvest', 'Carefully selected Phoenix dactylifera dates — the sole ingredient.', 'kitchen', '/images/dates-harvest.jpg', 6),
-  ('Outdoor Product Showcase', 'TF Nature''s Foods — crafted proudly in Nigeria.', 'events', '/images/outdoor-showcase.jpg', 7),
-  ('Nutrition & Purity Promise', 'Dates & Water only — rich in potassium, dietary fiber, and natural antioxidants.', 'products', '/images/syrup-nutrition-label.jpg', 8)
+  ('Date Syrup Surrounded by Fresh Dabino', 'Nature''s Date Syrup glass jar nestled among fresh ripe yellow and red dates.', 'products', '/images/IMG_5157.jpg', 1),
+  ('Pure Phoenix Dactylifera Craft', 'Close-up of our sealed Nature''s Date Syrup bottle and harvest-fresh dates.', 'products', '/images/IMG_5158.jpg', 2),
+  ('Wholesome Morning Bowl with Date Powder', 'Warm breakfast bowl topped with SallyDabs Date Powder, milk, and fresh strawberries.', 'lifestyle', '/images/IMG_5159.jpg', 3),
+  ('Nature''s Date Syrup Glass Jars', 'Freshly sealed jars alongside whole Dabino dates.', 'products', '/images/syrup-jars-dates.jpg', 4),
+  ('Certified Organic Dates Powder', 'Our signature green stand-up pouch — no additives, no preservatives.', 'products', '/images/date-powder-pouch.jpg', 5),
+  ('Full Syrup Family Lineup', 'Available in classic 500g glass jars and handy 100ml squeeze bottles.', 'products', '/images/syrup-family-bottles.jpg', 6),
+  ('Golden Drizzle Over Pancakes', 'Rich natural caramel flavour without a single grain of refined sugar.', 'lifestyle', '/images/hero-drizzle.jpg', 7),
+  ('Velvety Dabino Date Powder', 'Fine-milled date sugar ready for morning tea, lattes, and baking.', 'lifestyle', '/images/date-powder-bowl.jpg', 8),
+  ('Sun-Ripened Dates Harvest', 'Carefully selected Phoenix dactylifera dates — the sole ingredient.', 'kitchen', '/images/dates-harvest.jpg', 9),
+  ('Outdoor Product Showcase', 'TF Nature''s Foods — crafted proudly in Nigeria.', 'events', '/images/outdoor-showcase.jpg', 10),
+  ('Nutrition & Purity Promise', 'Dates & Water only — rich in potassium, dietary fiber, and natural antioxidants.', 'products', '/images/syrup-nutrition-label.jpg', 11)
 on conflict do nothing;
 
 insert into public.news_posts (slug, title, excerpt, content, cover_image, published)
