@@ -12,6 +12,9 @@ import {
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import { CeoPortraitSwitcher } from "@/components/CeoPortraitSwitcher";
+import { VideoGallerySection } from "@/components/VideoGallerySection";
+import { DEFAULT_VIDEOS } from "@/lib/defaults";
 import {
   getBusinessSettings,
   getPublicGallery,
@@ -292,12 +295,12 @@ export default async function HomePage() {
         <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
           <div className="overflow-hidden rounded-[2rem] border border-[#e3d4be] bg-[#162819] text-white shadow-xl">
             <div className="grid items-center lg:grid-cols-12">
-              <div className="relative aspect-[4/4] sm:aspect-[4/3] lg:col-span-5 lg:aspect-auto lg:h-full min-h-[340px]">
-                <Image
-                  src={settings.ceo_image_url || "/images/ceo-portrait.jpg"}
+              <div className="relative aspect-[4/4] sm:aspect-[4/3] lg:col-span-5 lg:aspect-auto lg:h-full min-h-[380px]">
+                <CeoPortraitSwitcher
+                  primarySrc={settings.ceo_image_url || "/images/sally1.jpg"}
+                  secondarySrc="/images/sally2.jpg"
                   alt="Salome Best (Sally), Founder and CEO of SallyDabs"
-                  fill
-                  className="object-cover object-top"
+                  className="h-full w-full min-h-[380px]"
                   sizes="(max-width: 1024px) 100vw, 480px"
                 />
               </div>
@@ -377,6 +380,28 @@ export default async function HomePage() {
               </Link>
             ))}
           </div>
+        </section>
+
+        {/* VIDEO REELS PREVIEW */}
+        <section className="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8">
+          <div className="flex items-end justify-between gap-4 mb-8">
+            <div>
+              <span className="text-xs font-bold uppercase tracking-widest text-[#C87D20]">
+                Watch &amp; Experience
+              </span>
+              <h2 className="font-serif-display mt-1 text-3xl font-bold text-[#1F1610]">
+                SallyDabs Kitchen Reels
+              </h2>
+            </div>
+            <Link
+              href="/gallery#videos"
+              className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#155724] hover:underline"
+            >
+              Watch all 7 videos
+              <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
+          <VideoGallerySection videos={DEFAULT_VIDEOS} maxItems={3} />
         </section>
 
         {/* NEWS & RECIPES PREVIEW */}

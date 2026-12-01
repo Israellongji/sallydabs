@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowRight, Award, Heart, Leaf, ShieldCheck } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import { CeoPortraitSwitcher } from "@/components/CeoPortraitSwitcher";
 import { getBusinessSettings } from "@/lib/data";
 
 export const dynamic = "force-dynamic";
@@ -64,15 +65,13 @@ export default async function AboutPage() {
         <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
           <div className="grid items-center gap-12 rounded-[2rem] border border-[#e3d4be] bg-white p-6 shadow-md sm:p-10 lg:grid-cols-12">
             <div className="lg:col-span-5">
-              <div className="relative aspect-[3/4] overflow-hidden rounded-2xl border border-[#e3d4be] bg-[#f8f3ea] shadow-sm">
-                <Image
-                  src={settings.ceo_image_url || "/images/ceo-portrait.jpg"}
-                  alt="Salome Best (Sally), CEO of SallyDabs"
-                  fill
-                  className="object-cover object-top"
-                  sizes="(max-width: 1024px) 100vw, 440px"
-                />
-              </div>
+              <CeoPortraitSwitcher
+                primarySrc={settings.ceo_image_url || "/images/sally1.jpg"}
+                secondarySrc="/images/sally2.jpg"
+                alt="Salome Best (Sally), CEO of SallyDabs"
+                className="aspect-[3/4] w-full rounded-2xl border border-[#e3d4be] bg-[#f8f3ea] shadow-sm"
+                sizes="(max-width: 1024px) 100vw, 440px"
+              />
             </div>
 
             <div className="lg:col-span-7">
