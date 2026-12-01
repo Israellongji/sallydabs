@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Playfair_Display, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import { PwaRegister } from "@/components/PwaRegister";
+import { INSTAGRAM_URL } from "@/lib/defaults";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -115,6 +116,7 @@ export default function RootLayout({
     },
     servesCuisine: "Organic Natural Sweeteners",
     areaServed: "NG",
+    sameAs: [INSTAGRAM_URL],
   };
 
   return (
