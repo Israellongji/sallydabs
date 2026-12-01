@@ -27,9 +27,13 @@ export default async function OrderPage() {
             Order SallyDabs Date Syrup &amp; Date Powder
           </h1>
           <p className="mt-3 text-sm leading-relaxed text-[#5c4e43] sm:text-base">
-            Select Date Syrup bottles, Date Powder packs, or both in any quantity you
-            need. Once submitted, Salome and our fulfillment team receive an instant
-            alert to confirm delivery.
+            Join over 200 happy customers enjoying 100% natural, infant- and
+            diabetic-friendly Date Syrup and Date Powder. Select bottles, powder packs,
+            or both below.
+          </p>
+          <p className="mt-3 inline-block rounded-xl border border-[#bcd4c0] bg-[#edf6ee] px-4 py-2 text-xs font-medium text-[#155724]">
+            <strong>Freshness Care:</strong> Contains zero preservatives — refrigerate or
+            freeze your Date Syrup once the seal is opened.
           </p>
         </div>
 

@@ -226,7 +226,7 @@ values (
   'default',
   'SallyDabs (Nature''s Foods)',
   'Salome Best (Sally)',
-  'Salome Best — popularly known as Sally — founded SallyDabs from her passion for wholesome, unrefined Nigerian nutrition. Combining her nickname Sally with Dabino (the Hausa word for Dates), she crafts 100% pure, additive-free Date Syrup and Date Powder for families across Nigeria and beyond.',
+  'Born and raised in Jos, Plateau State, Salome Best (popularly known as Sally) holds a B.Sc. in Biochemistry from the University of Jos and an M.Sc. in Biotechnology from the Nigerian Defence Academy (NDA), Kaduna. Combining her scientific background with her passion for wholesome nutrition, she founded SallyDabs after discovering the potential of pure Dabino processing from a cousin visiting Jos. A dedicated Nestlé professional, proud member of Koinonia Global Ministry, lover of gold jewelry, and devoted cousin to Pamela, Sally pours her heart into helping over 200 happy customers live healthier lives.',
   '/images/sally1.jpg'
 ) on conflict (id) do nothing;
 

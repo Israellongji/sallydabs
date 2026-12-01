@@ -1,7 +1,14 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Award, Heart, Leaf, ShieldCheck } from "lucide-react";
+import {
+  ArrowRight,
+  Award,
+  GraduationCap,
+  ShieldCheck,
+  Snowflake,
+  Sparkles,
+} from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { CeoPortraitSwitcher } from "@/components/CeoPortraitSwitcher";
@@ -35,15 +42,19 @@ export default async function AboutPage() {
                   <span className="text-[#155724]">SallyDabs</span>.
                 </h1>
                 <p className="mt-5 text-base leading-relaxed text-[#5c4e43]">
-                  <strong>SallyDabs (Nature&apos;s Foods)</strong> was born out of a
-                  simple kitchen conviction: families deserve rich, delicious sweetness
-                  without refined white sugar, chemical preservatives, or hidden syrups.
+                  <strong>SallyDabs (Nature&apos;s Foods)</strong> is a Nigerian health
+                  food store trusted by <strong>over 200 happy customers</strong>{" "}
+                  enjoying healthier living with 100% natural, infant-friendly, and
+                  diabetic-friendly Date Syrup and Date Powder.
                 </p>
                 <p className="mt-4 text-base leading-relaxed text-[#5c4e43]">
-                  Combining the founder&apos;s beloved nickname <strong>Sally</strong>{" "}
-                  with <strong>Dabino</strong> — the rich Hausa name for whole dates —
-                  every bottle of our Date Syrup and every pouch of our Date Powder
-                  carries that promise of purity.
+                  The story began in <strong>Jos, Plateau State</strong>, when Salome
+                  Best&apos;s cousin — who lived in Kano with her husband and was visiting
+                  Jos to wean her baby — introduced her to the <em>dabino</em> business.
+                  Because her cousin&apos;s main focus was her makeup business, she never
+                  pursued dates full-time. Sally recognized the nutritional science behind
+                  pure <em>Phoenix dactylifera</em> processing and poured her heart into
+                  building SallyDabs to serve community health.
                 </p>
               </div>
               <div className="lg:col-span-6">
@@ -89,29 +100,60 @@ export default async function AboutPage() {
                 {settings.ceo_bio}
               </p>
               <p className="mt-4 text-base leading-relaxed text-[#4a3b30]">
-                Known warmly to customers, friends, and community partners as{" "}
-                <strong>Sally</strong>, Salome Best personally oversees ingredient
-                sourcing, hygienic processing, and batch quality control. Her goal is to
-                make pure Nigerian-crafted Date Syrup and Date Powder a trusted staple in
-                every pantry — from baby meals and family breakfasts to artisan bakeries.
+                Born and raised in <strong>Jos, Plateau State</strong>, Salome Best
+                earned her <strong>Bachelor&apos;s degree in Biochemistry</strong> from
+                the <strong>University of Jos</strong> and went on to obtain a{" "}
+                <strong>Master&apos;s degree in Biotechnology</strong> from the{" "}
+                <strong>Nigerian Defence Academy (NDA), Kaduna</strong>. Today, she
+                serves as a dedicated staff member at <strong>Nestlé</strong> while
+                pouring her heart into SallyDabs — balancing her career and business with
+                grace as a strong, God-fearing leader and proud member of{" "}
+                <strong>Koinonia Global Ministry</strong>.
+              </p>
+              <p className="mt-4 text-base leading-relaxed text-[#4a3b30]">
+                Outside the lab and kitchen, Sally has a warm love for classic{" "}
+                <strong>gold jewelry</strong> and cherishes family deeply — holding a
+                special bond with her dear cousin sister <strong>Pamela</strong>, whom she
+                loves like her own self.
               </p>
 
               <div className="mt-8 grid gap-4 sm:grid-cols-3">
                 <div className="rounded-2xl border border-[#eadfce] bg-[#FDFBF7] p-4">
-                  <Leaf className="h-5 w-5 text-[#155724]" />
-                  <p className="mt-2 text-sm font-bold text-[#1F1610]">100% Natural</p>
-                  <p className="text-xs text-[#645549]">Only whole Dabino dates &amp; water</p>
+                  <GraduationCap className="h-5 w-5 text-[#155724]" />
+                  <p className="mt-2 text-sm font-bold text-[#1F1610]">
+                    Biochemistry &amp; Biotech
+                  </p>
+                  <p className="text-xs text-[#645549]">
+                    B.Sc. UniJos &amp; M.Sc. NDA Kaduna
+                  </p>
                 </div>
                 <div className="rounded-2xl border border-[#eadfce] bg-[#FDFBF7] p-4">
                   <ShieldCheck className="h-5 w-5 text-[#155724]" />
-                  <p className="mt-2 text-sm font-bold text-[#1F1610]">Batch Tested</p>
-                  <p className="text-xs text-[#645549]">Hygienic sealed packaging</p>
+                  <p className="mt-2 text-sm font-bold text-[#1F1610]">
+                    200+ Happy Customers
+                  </p>
+                  <p className="text-xs text-[#645549]">
+                    Infant &amp; diabetic-friendly purity
+                  </p>
                 </div>
                 <div className="rounded-2xl border border-[#eadfce] bg-[#FDFBF7] p-4">
-                  <Heart className="h-5 w-5 text-[#C87D20]" />
-                  <p className="mt-2 text-sm font-bold text-[#1F1610]">Family First</p>
-                  <p className="text-xs text-[#645549]">Safe for kids &amp; wellness diets</p>
+                  <Sparkles className="h-5 w-5 text-[#C87D20]" />
+                  <p className="mt-2 text-sm font-bold text-[#1F1610]">
+                    Faith &amp; Purpose
+                  </p>
+                  <p className="text-xs text-[#645549]">
+                    Koinonia Global Ministry &amp; Nestlé
+                  </p>
                 </div>
+              </div>
+
+              <div className="mt-6 flex items-start gap-3 rounded-2xl border border-[#bcd4c0] bg-[#edf6ee] p-4 text-xs text-[#155724]">
+                <Snowflake className="mt-0.5 h-4 w-4 shrink-0" />
+                <span>
+                  <strong>Storage Caution:</strong> Our Date Syrup contains zero
+                  preservatives. Once the seal is opened, keep it refrigerated or frozen
+                  in a cold environment.
+                </span>
               </div>
 
               <div className="mt-8 flex flex-wrap gap-3">

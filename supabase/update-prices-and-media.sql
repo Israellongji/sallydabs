@@ -18,7 +18,9 @@ set price_ngn = 10000, cost_ngn = 5200
 where slug = 'sallydabs-wellness-combo';
 
 update public.business_settings
-set ceo_image_url = '/images/sally1.jpg'
+set
+  ceo_image_url = '/images/sally1.jpg',
+  ceo_bio = 'Born and raised in Jos, Plateau State, Salome Best (popularly known as Sally) holds a B.Sc. in Biochemistry from the University of Jos and an M.Sc. in Biotechnology from the Nigerian Defence Academy (NDA), Kaduna. Combining her scientific background with her passion for wholesome nutrition, she founded SallyDabs after discovering the potential of pure Dabino processing from a cousin visiting Jos. A dedicated Nestlé professional, proud member of Koinonia Global Ministry, lover of gold jewelry, and devoted cousin to Pamela, Sally pours her heart into helping over 200 happy customers live healthier lives.'
 where id = 'default';
 
 insert into public.gallery_items (title, caption, category, image_url, sort_order)
