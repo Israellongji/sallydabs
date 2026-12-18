@@ -30,6 +30,8 @@ interface OrderSuccessData {
   order_number: string;
   total_ngn: number;
   items: Array<{ product_name: string; quantity: number; line_total_ngn: number }>;
+  customer_email?: string;
+  customer_email_sent?: boolean;
 }
 
 export function OrderBuilder({ products }: OrderBuilderProps) {
@@ -121,7 +123,11 @@ export function OrderBuilder({ products }: OrderBuilderProps) {
       if (!res.ok) {
         setError(data.error || "Could not submit your order. Please try again.");
       } else {
-        setSuccess(data.order);
+        setSuccess({
+          ...data.order,
+          customer_email: customerEmail.trim(),
+          customer_email_sent: Boolean(data.notifications?.email?.customerEmailSent),
+        });
       }
     } catch {
       setError("Network error while submitting your order. Please try again.");
@@ -145,11 +151,23 @@ export function OrderBuilder({ products }: OrderBuilderProps) {
           <CheckCircle2 className="h-9 w-9" />
         </div>
         <h2 className="font-serif-display mt-5 text-3xl font-bold text-[#155724]">
-          Order Request Received!
+          Order Confirmed!
         </h2>
         <p className="mt-2 text-sm text-[#5c4e43]">
-          Thank you, <strong>{customerName}</strong>. Salome and the SallyDabs team have
-          been notified by email and instant alert.
+          {success.customer_email_sent && success.customer_email ? (
+            <>
+              Thank you, <strong>{customerName}</strong>! Your order has been
+              successfully placed. We&apos;ve sent a confirmation email with your
+              full order details to <strong>{success.customer_email}</strong>, and
+              Salome&apos;s team has been notified.
+            </>
+          ) : (
+            <>
+              Thank you, <strong>{customerName}</strong>! Your order has been
+              successfully placed, and Salome and the SallyDabs team have been
+              notified.
+            </>
+          )}
         </p>
 
         <div className="mt-6 rounded-2xl border border-[#eadfce] bg-[#FDFBF7] p-5 text-left">

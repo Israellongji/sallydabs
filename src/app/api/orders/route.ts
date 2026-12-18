@@ -142,6 +142,8 @@ export async function POST(request: Request) {
       .map((i) => `${i.quantity}x ${i.unit_label}`)
       .join(", ");
 
+    const siteOrigin = new URL(request.url).origin;
+
     const [emailResult, pushResult] = await Promise.all([
       sendOrderNotificationEmails({
         orderNumber,
@@ -154,6 +156,7 @@ export async function POST(request: Request) {
         notes,
         items: resolvedItems,
         totalNgn: subtotal,
+        siteOrigin,
       }),
       sendAdminPushNotifications({
         title: `New SallyDabs Order #${orderNumber}`,
