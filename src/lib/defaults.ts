@@ -194,54 +194,59 @@ export const DEFAULT_GALLERY: GalleryItem[] = [
   },
 ];
 
+const REELS_STORAGE_BASE = `${(
+  process.env.NEXT_PUBLIC_SUPABASE_URL ||
+  "https://ygfdwmipjhdrqoxqgoui.supabase.co"
+).replace(/\/$/, "")}/storage/v1/object/public/media/reels`;
+
 export const DEFAULT_VIDEOS: VideoReelItem[] = [
   {
     id: "vid-1",
     title: "Inside the SallyDabs Kitchen",
     caption: "Watch how our 100% pure Dabino Date Syrup is crafted and bottled.",
-    src: "/images/sallydabs-reel-1.mp4",
+    src: `${REELS_STORAGE_BASE}/sallydabs-reel-1.mp4`,
     poster: "/images/IMG_5157.jpg",
   },
   {
     id: "vid-2",
     title: "Thick, Rich Caramel Texture",
     caption: "Zero added sugar, zero preservatives — pure natural date goodness.",
-    src: "/images/sallydabs-reel-2.mp4",
+    src: `${REELS_STORAGE_BASE}/sallydabs-reel-2.mp4`,
     poster: "/images/hero-drizzle.jpg",
   },
   {
     id: "vid-3",
     title: "Everyday Ways to Enjoy Date Powder",
     caption: "Swirl into breakfast bowls, pap, smoothies, and healthy bakes.",
-    src: "/images/sallydabs-reel-3.mp4",
+    src: `${REELS_STORAGE_BASE}/sallydabs-reel-3.mp4`,
     poster: "/images/IMG_5159.jpg",
   },
   {
     id: "vid-4",
     title: "From Whole Dates to Your Table",
     caption: "Fresh batches inspected and sealed by Salome Best (Sally).",
-    src: "/images/sallydabs-reel-4.mp4",
+    src: `${REELS_STORAGE_BASE}/sallydabs-reel-4.mp4`,
     poster: "/images/IMG_5158.jpg",
   },
   {
     id: "vid-5",
     title: "Pantry & Packaging Showcase",
     caption: "Glass jars, 100ml travel squeeze bottles, and 500g organic pouches.",
-    src: "/images/sallydabs-reel-5.mp4",
+    src: `${REELS_STORAGE_BASE}/sallydabs-reel-5.mp4`,
     poster: "/images/outdoor-showcase.jpg",
   },
   {
     id: "vid-6",
     title: "Customer Favorites & Serving Ideas",
     caption: "How families across Nigeria sweeten meals naturally with SallyDabs.",
-    src: "/images/sallydabs-reel-6.mp4",
+    src: `${REELS_STORAGE_BASE}/sallydabs-reel-6.mp4`,
     poster: "/images/syrup-family-bottles.jpg",
   },
   {
     id: "vid-7",
     title: "Nature's Dabino Quality Promise",
     caption: "Behind the scenes with SallyDabs (Nature's Foods).",
-    src: "/images/sallydabs-reel-7.mp4",
+    src: `${REELS_STORAGE_BASE}/sallydabs-reel-7.mp4`,
     poster: "/images/date-powder-pouch.jpg",
   },
 ];

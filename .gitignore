@@ -40,3 +40,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# video reels (hosted on Supabase Storage CDN)
+public/images/*.mp4

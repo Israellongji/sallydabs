@@ -25,7 +25,15 @@ export function VideoGallerySection({
               poster={video.poster}
               controls
               playsInline
-              preload="metadata"
+              preload="none"
+              onPlay={(e) => {
+                const current = e.currentTarget;
+                document.querySelectorAll("video").forEach((el) => {
+                  if (el !== current && !el.paused) {
+                    el.pause();
+                  }
+                });
+              }}
               className="h-full w-full object-cover"
             >
               Your browser does not support HTML5 video playback.
