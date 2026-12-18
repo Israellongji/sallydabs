@@ -71,11 +71,6 @@ export function Footer() {
                   News &amp; Recipes
                 </Link>
               </li>
-              <li>
-                <Link href="/admin" className="hover:text-white transition">
-                  Business Admin Portal
-                </Link>
-              </li>
             </ul>
           </div>
 

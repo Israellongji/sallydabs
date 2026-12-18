@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { Menu, X, ShoppingBag, ShieldCheck, Instagram } from "lucide-react";
+import { Menu, X, ShoppingBag, Instagram } from "lucide-react";
 import { INSTAGRAM_URL } from "@/lib/defaults";
 
 const NAV_LINKS = [
@@ -74,13 +74,6 @@ export function Navbar() {
             <Instagram className="h-4 w-4" />
           </a>
           <Link
-            href="/admin"
-            className="inline-flex items-center gap-1.5 rounded-full border border-[#dfd2be] px-3.5 py-2 text-xs font-semibold text-[#5a4a3d] transition hover:border-[#155724] hover:text-[#155724]"
-          >
-            <ShieldCheck className="h-3.5 w-3.5" />
-            Admin
-          </Link>
-          <Link
             href="/order"
             className="inline-flex items-center gap-2 rounded-full bg-[#155724] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#0e3d19]"
           >
@@ -133,13 +126,6 @@ export function Navbar() {
               >
                 <Instagram className="h-4 w-4" />
               </a>
-              <Link
-                href="/admin"
-                onClick={() => setOpen(false)}
-                className="rounded-full border border-[#dfd2be] px-4 py-2.5 text-sm font-semibold text-[#5a4a3d]"
-              >
-                Admin
-              </Link>
             </div>
           </div>
         </div>
